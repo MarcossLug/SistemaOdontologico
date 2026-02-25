@@ -1,5 +1,5 @@
 import { DataTypes, Model } from "sequelize";
-import sequelize from "./config/db";
+import sequelize from "../config/db";
 import User from "./User";
 import License from "./License";
 import Patient from "./Patient"; 

@@ -1,7 +1,7 @@
 import { DataTypes, Model, Sequelize } from "sequelize";
-import sequelize from "./config/db"; // Import your Sequelize instance
-import { License } from "./index";
-import { ToothAct } from "./index";
+import sequelize from "../config/db"; // Import your Sequelize instance
+import License from "./License";
+import ToothAct from "./ToothAct";
 
 class Act extends Model {
     public actID!: number;

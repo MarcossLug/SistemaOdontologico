@@ -1,5 +1,5 @@
 import { DataTypes, Model } from "sequelize";
-import sequelize from "./config/db";
+import sequelize from "../config/db";
 import EntityType from "../enums/EntityType";
 import LogsAction from "../enums/LogsAction";
 

@@ -1,5 +1,5 @@
 import { DataTypes, Model } from 'sequelize';
-import sequelize from './config/db'; // Import your Sequelize instance
+import sequelize from "../config/db"; // Import your Sequelize instance
 import License from './License'; // Import the License model
 
 class Product extends Model {

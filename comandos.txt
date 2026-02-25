@@ -1,0 +1,15 @@
+# 1. Apagamos y borramos la imagen vieja
+docker-compose down
+docker rmi smiluster-backend
+
+# 2. Reconstruimos desde cero con los archivos corregidos
+
+docker-compose build --no-cache backend
+
+docker-compose up -d
+
+-Espera unos segundos y revisa los logs del backend:
+
+PowerShell:
+
+docker logs smiluster-api

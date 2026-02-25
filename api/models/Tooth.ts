@@ -1,5 +1,5 @@
 import { DataTypes, Model } from "sequelize";
-import sequelize from "./config/db"; // Import your Sequelize instance
+import sequelize from "../config/db"; // Import your Sequelize instance
 import Patient from "./Patient";
 import { License } from "./index";
 import { ToothAct } from "./index";
